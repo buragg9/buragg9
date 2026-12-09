@@ -26,5 +26,5 @@
 ### 📬 Contact & Socials
 
 <a href="mailto:burakkarademir09@gmail.com"><kbd>📧 Email</kbd></a>
-<a href="[https://linkedin.com](https://www.linkedin.com/in/burak-karademir-1a6135294?utm_source=share_via&utm_content=profile&utm_medium=member_android)"><kbd>💼 LinkedIn</kbd></a>
-<a href="[https://instagram.com](https://www.instagram.com/buragg9?evlk=MXBncTlqNmN2YTR4OA==)"><kbd>📸 Instagram</kbd></a>
+<a href="https://www.linkedin.com/in/burak-karademir-1a6135294"><kbd>💼 LinkedIn</kbd></a>
+<a href="https://www.instagram.com/buragg9"><kbd>📸 Instagram</kbd></a>
