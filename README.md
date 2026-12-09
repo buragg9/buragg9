@@ -1,7 +1,4 @@
-
-<div align="center">
-  <img src="https://demolab.com" alt="Typing SVG" />
-</div>
+# Hi, I'm Burak Karademir 👋
 
 ```json
 {
@@ -16,34 +13,13 @@
 
 ### ⚡ Tech Stack
 
-<p align="left">
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-</p>
+* **Languages:** `C#` • `Python` • `Java` • `C++`
+* **Database:** `SQL`
+* **Web:** `HTML5` • `CSS3`
+* **Tools:** `Git` • `GitHub` • `VS Code` • `Visual Studio`
 
 ### 📬 Contact & Socials
 
-<p align="left">
-  <a href="mailto:burakkarademir09@gmail.com">
-    <img src="https://shields.io" />
-  </a>
-  <a href="https://linkedin.com">
-    <img src="https://shields.io" />
-  </a>
-  <a href="https://instagram.com">
-    <img src="https://shields.io" />
-  </a>
-</p>
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://vercel.app" />
-</p>
+* 📧 **Email:** [burakkarademir09@gmail.com](mailto:burakkarademir09@gmail.com)
+* 💼 **LinkedIn:** [linkedin.com](https://linkedin.com)
+* 📸 **Instagram:** [instagram.com](https://instagram.com)
