@@ -20,6 +20,7 @@
 
 ### 📬 Contact & Socials
 
-* 📧 **Email:** [burakkarademir09@gmail.com](mailto:burakkarademir09@gmail.com)
-* 💼 **LinkedIn:** [linkedin.com](https://linkedin.com)
-* 📸 **Instagram:** [instagram.com](https://instagram.com)
+<a href="mailto:burakkarademir09@gmail.com"><kbd>📧 Email</kbd></a>
+<a href="https://linkedin.com"><kbd>💼 LinkedIn</kbd></a>
+<a href="https://instagram.com"><kbd>📸 Instagram</kbd></a>
+
